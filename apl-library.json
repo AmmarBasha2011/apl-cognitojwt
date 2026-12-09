@@ -1,20 +1,20 @@
 {
-  "name": "cognitojwt",
-  "package": "cognitojwt",
-  "version": "1.0.0",
-  "title": "مكتبة cognitojwt — مكتبة cognitojwt للغة APL للغة APL",
-  "description": "مكتبة cognitojwt للغة APL. كلمات عربية للغة APL تلف حزمة cognitojwt.",
-  "entry": "cognitojwt_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cognitojwt"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cognitojwt"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cognitojwt"
+ "name": "cognitojwt",
+ "package": "cognitojwt",
+ "version": "1.0.0",
+ "title": "مكتبة cognitojwt للغة APL",
+ "description": "مكتبة cognitojwt للغة APL. كلمات عربية للغة APL تلف حزمة cognitojwt.",
+ "entry": "cognitojwt_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cognitojwt"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cognitojwt"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cognitojwt"
 }
