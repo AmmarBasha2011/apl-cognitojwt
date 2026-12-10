@@ -3,7 +3,7 @@
  "package": "cognitojwt",
  "version": "1.0.0",
  "title": "مكتبة cognitojwt للغة APL",
- "description": "مكتبة cognitojwt للغة APL. كلمات عربية للغة APL تلف حزمة cognitojwt.",
+ "description": "فك رموز Amazon Cognito والتحقق منها بأسماء عربية: انتهاء الصلاحية، ومعرّف العميل، ونوع الرمز.",
  "entry": "cognitojwt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
